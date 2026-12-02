@@ -15,7 +15,7 @@
   },
   "devDependencies": {
     "serve": "^14",
-    "vercel": "^58"
+    "vercel": "^68"
   },
   "engines": {
     "node": "^24",
